@@ -1,0 +1,7 @@
+flask>=3.0.0
+PyTDC
+rdkit
+scikit-learn
+numpy
+pandas
+requests
